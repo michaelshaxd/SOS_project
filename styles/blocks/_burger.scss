@@ -1,0 +1,46 @@
+.burger{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: end;
+  row-gap: 8px;
+  width: 44px;
+  height: 44px;
+  border-radius: 4px;
+  z-index: 200;
+  padding: 7px;
+  position: relative;
+  
+  @include hover{
+    background-color: var(--color-red);
+  }
+
+  &.burger-is-active{
+    .burger__line:first-child{
+      rotate: 45deg;
+      translate: 0 10px;
+    }
+
+    .burger__line:nth-child(2){
+      width: 0;
+    }
+
+    .burger__line:last-child{
+      width: 30px;
+      rotate: -45deg;
+      translate: 0 -10px;
+    }
+  }
+
+  &__line{
+    display: block;
+    width: 30px;
+    height: 2px;
+    background-color: var(--color-light);
+    border-radius: 15px;
+
+    &:last-child{
+      width: 20px;
+    }
+  }
+}

@@ -1,0 +1,20 @@
+.actions{
+  display: flex;
+  align-items: center;
+  column-gap: 48px;
+
+  &__links{
+    display: flex;
+    column-gap: 17px;
+  }
+
+  &__link{
+    @include flex-center;
+
+    @include hover{
+      path{
+        fill: var(--color-red);
+      }
+    }
+  }
+}

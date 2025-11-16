@@ -1,0 +1,112 @@
+.newsletter{
+  background-image: url("../../images/newsletter/image.png");
+  background-position: 0% 0%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-color: #080A0B;
+
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  height: 76vh;
+
+  @include mobile{
+    background-position: -74% 42%;
+    background-size: 65%;
+    height: 64vh;
+  }
+
+  &__inner{
+    width: 100%;
+    max-width: 652px;
+  }
+
+  &__text-wrapper{
+    margin-bottom: fluid(25,50);
+
+    @include mobile{
+      width: 60%;
+      margin-left: auto;
+    }
+  }
+
+  &__subtitle{
+    color: var(--color-light);
+    margin-bottom: 10px;
+  }
+
+  &__title{
+    margin-bottom: fluid(25,50);
+  }
+
+  &__form{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+
+    @include mobile{
+      flex-direction: column;
+      align-items: end;
+    }
+  }
+
+  &__form-field{
+    position: relative;
+    width: 100%;
+    max-width: 360px;
+
+    &:has(.newsletter__input:not(:placeholder-shown)){
+      .newsletter__label{
+        scale: 0.7;
+        translate: -2.5em -2.2em;
+        color: var(--color-orange);
+      }
+
+      .newsletter__input{
+        padding-top: 0;
+      }
+    }
+
+    @include mobile-s{
+      max-width: none;
+    }
+  }
+
+  &__label{
+    position: absolute;
+    top: 6%;
+    left: 6%;
+    pointer-events: none;
+    user-select: none;
+
+    @include fluid-text(12,14);
+    color: var(--color-light-50)
+  }
+
+  &__input{
+    display: inline-flex;
+    height: fluid(44,61);
+    width: 100%;
+    padding-left: fluid(16,20);
+    padding-top: 15px;
+
+    background-color: var(--color-grey);
+    border-radius: fluid(3,5);
+    color: var(--color-light);
+
+    &::placeholder{
+      @include fluid-text(14,16);
+      color: var(--color-orange);
+    }
+
+    @include mobile{
+      background-color: rgba(28, 28, 28, 0.8);
+    }
+  }
+
+  &__button{
+    @include mobile-s{
+      width: 100%;
+    }
+  }
+}

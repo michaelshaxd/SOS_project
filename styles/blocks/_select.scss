@@ -1,0 +1,41 @@
+.select{
+  font-size: 12px;
+  width: 60px;
+  position: relative;
+  cursor: pointer;
+
+  &.is-active &__body{
+    opacity: 1;
+  }
+
+  &__header{
+    display: flex;
+    align-items: center;
+    column-gap: 5px;
+    padding-inline: 8px;
+  }
+
+  &__body{
+    @include flex-column;
+
+    row-gap: 10px;
+    background-color: var(--color-dark);
+    border-radius: 3px;
+    padding: 10px 8px;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 170%;
+    opacity: 0;
+
+    @include tablet{
+      top: -760%;
+    }
+  }
+
+  &__item{
+    @include hover{
+      color: var(--color-orange);
+    }
+  }
+}

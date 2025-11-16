@@ -1,0 +1,63 @@
+*{
+  transition: var(--transition);
+}
+
+body{
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 400;
+  color: var(--color-light);
+  @include fluid-text(14,18);
+}
+
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+h1,.h1{
+  @include fluid-text(33, 80);
+  letter-spacing: 3px;
+}
+
+h2,.h2{
+  @include fluid-text(21, 36);
+  letter-spacing: 2px;
+  color: var(--color-orange);
+}
+
+h3,.h3{
+  @include fluid-text(18, 24);
+  letter-spacing: 2px;
+}
+
+.h3-alternate{
+  @include fluid-text(21, 24);
+  letter-spacing: 2px;
+  color: var(--color-orange);
+}
+
+a{
+  text-decoration: none;
+  color: currentColor;
+}
+
+button{
+  background: none;
+  border: none;
+}
+
+input{
+  border: none;
+  background-color: transparent;
+  padding: 0;
+  margin: 0;
+}
+
+button, input{
+  &:focus{
+    outline: 1px dashed var(--color-orange);
+    outline-offset: 2px;
+  }
+}

@@ -1,0 +1,27 @@
+.blockquote{
+  background-color: var(--color-grey);
+  border-radius: 10px;
+  width: 100%;
+  max-width: 450px;
+  padding: 16px 16px 21px;
+
+  @include mobile{
+    padding: 14px 16px 10px;
+  }
+
+  &__author{
+    margin-bottom: fluid(14,20);
+  }
+
+  &__quote{
+    display: block;
+    margin-bottom: 8px;
+  }
+
+  &__date{
+    @include fluid-text(12,14);
+
+    display: block;
+    color: var(--color-light-50);
+  }
+}

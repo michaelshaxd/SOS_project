@@ -1,0 +1,87 @@
+.header{
+  @include flex-column;
+
+  justify-content: space-between;
+  position: relative;
+  padding-block: 20px 53px;
+  overflow-x: hidden;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  &__logo-wrapper{
+    width: 32px;
+    height: 32px;
+  }
+
+  &__promo{
+    display: flex;
+    justify-content: space-between;
+    column-gap: 20px;
+  }
+
+  .nav__list{
+    @include tablet{
+      flex-direction: column;
+      align-items: start;
+      row-gap: 24px;
+    }
+  }
+  
+  &__body{
+    @include flex-column;
+
+    align-items: center;
+    text-align: center;
+    width: calc(100% - var(--project-padding-x) * 2);
+    position: absolute;
+    left: 50%;
+    top: 45%;
+    transform: translate(-50%, -50%);
+  }
+
+  &__title{
+    margin-bottom: 6px;
+  }
+
+  &__subtitle{
+    margin-bottom: clamp(12px, 2.08vw, 30px);
+    color: var(--color-light);
+  }
+
+  &__price{
+    position: relative;
+
+    &::before{
+      content: '';
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      left: calc(-1 * var(--button-column-gap) / 2);
+      width: 1px;
+      height: 100%;
+      background-color: var(--color-dark);
+    }
+  }
+
+  &__next-link{
+    @include flex-column;
+
+    align-items: center;
+    row-gap: 8px;
+    align-self: center;
+
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+
+    @include hover{
+      color: var(--color-red);
+
+      path{
+        stroke: var(--color-red);
+      }
+    }
+  }
+}

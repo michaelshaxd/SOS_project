@@ -1,0 +1,20 @@
+.button{
+  width: clamp(216px, 18.05vw, 260px);
+  padding-block: clamp(13px, 1.18vw,17px) clamp(13px, 1.39vw, 20px);
+  background-color: var(--color-orange);
+  border-radius: 4px;
+
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: var(--button-column-gap);
+
+  font-weight: 700;
+  font-size: clamp(14px, 1.11vw, 16px);
+  color: var(--color-dark);
+
+  @include hover{
+    background-color: var(--color-red);
+    cursor: pointer;
+  }
+}

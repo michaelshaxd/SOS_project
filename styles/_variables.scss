@@ -1,0 +1,20 @@
+:root{
+  --color-light: #FFFFFF;
+  --color-light-50: rgba(255, 255, 255, 0.5);
+  --color-dark: #000;
+  --color-orange: #FFB548;
+  --color-red: #FF1313;
+  --color-grey: #1c1c1c;
+
+  --container-width: 1200px;
+
+  --project-padding-x: clamp(60px, 8.33vw, 120px);
+
+  --transition: all 0.2s ease-in-out;
+
+  --button-column-gap: clamp(15px, 1.8vw ,26px);
+
+  @include desktop{
+    --project-padding-x: clamp(15px, 4.16vw, 60px);
+  }
+}

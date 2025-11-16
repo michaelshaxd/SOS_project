@@ -1,0 +1,10 @@
+.link-click-aria{
+  position: relative;
+
+  &::before{
+    content: '';
+    @include abc-center;
+    @include square(44);
+    transition: var(--transition);
+  }
+}

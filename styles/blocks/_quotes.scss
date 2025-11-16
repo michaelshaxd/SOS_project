@@ -1,0 +1,54 @@
+.quotes{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  gap: 30px;
+  background-color: var(--color-dark);
+
+  @include mobile{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  &__text{
+    max-width: 436px;
+
+    @include mobile{
+      display: flex;
+      flex-direction: column;
+    }
+  }
+
+  &__subtitle{
+    color: var(--color-light);
+    margin-bottom: 10px;
+  }
+
+  &__title,
+  &__description{
+    margin-bottom: fluid(25,50);
+  }
+
+  &__content{
+    display: grid;
+    row-gap: fluid(20,30);
+
+    @include mobile{
+      width: 100%;
+    }
+  }
+
+  &__blockquote{
+    &:first-child,
+    &:last-child{
+      justify-self: end;
+    }
+  }
+
+  &__link{
+    @include mobile{
+      align-self: center;
+    }
+  }
+}

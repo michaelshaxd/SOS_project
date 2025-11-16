@@ -1,0 +1,9 @@
+.logo{
+  width: clamp(33px, 3.89vw, 56px);
+  height: clamp(33px, 3.89vw, 56px);
+  position: relative;
+
+  &__image{
+    @include abc-center;
+  }
+}

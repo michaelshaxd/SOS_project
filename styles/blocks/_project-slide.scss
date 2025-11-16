@@ -1,0 +1,6 @@
+.project-slide{
+  scroll-snap-align: start;
+  min-height: 100vh;
+  padding-inline: var(--project-padding-x);
+  overflow-y: hidden;
+}

@@ -1,0 +1,37 @@
+.features{
+  background-image: url('../../images/features/bg.png');
+  background-size: cover;
+  background-position: 2%;
+  background-repeat: no-repeat;
+  padding-top: fluid(82,174);
+  position: relative;
+
+  @include tablet{
+    background-position: 30%;
+
+    &::after{
+      content:'';
+      position: absolute;
+      inset: 0;
+      background-color: rgba(0, 0, 0, 0.4);
+      z-index: 100;
+    }
+  }
+  
+  &__inner{
+    max-width: 410px;
+    position: absolute;
+    top: fluid(82,230);
+    left: fluid(116,810);
+    z-index:200;
+  }
+
+  &__subtitle{
+    margin-bottom: fluid(4,10);
+    color: var(--color-light);
+  }
+
+  &__title{
+    margin-bottom: fluid(30,60);
+  }
+}

@@ -1,0 +1,8 @@
+.project-slider{
+  max-width: 1440px;
+  margin-inline: auto;
+
+  scroll-snap-type: y mandatory;
+  overflow-y: auto;
+  height: 100vh;
+}

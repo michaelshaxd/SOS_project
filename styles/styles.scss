@@ -1,0 +1,41 @@
+@import
+  './fonts',
+  './normalize',
+  './media',
+  './variables',
+  './mixins',
+  './globals',
+  './utils'
+;
+
+@import
+  './blocks/project-slider',
+  './blocks/project-slide',
+  './blocks/select',
+  './blocks/logo',
+  './blocks/nav',
+  './blocks/button',
+  './blocks/header',
+  './blocks/actions',
+  './blocks/overlay',
+  './blocks/link-click-aria',
+  './blocks/burger',
+
+  './blocks/about',
+  './blocks/slider',
+  './blocks/pagination',
+
+  './blocks/features',
+  './blocks/accordion',
+
+  './blocks/requirements',
+
+  './blocks/quotes',
+  './blocks/blockquote',
+  './blocks/author',
+
+  './blocks/newsletter',
+
+  './blocks/footer'
+
+;

@@ -1,0 +1,58 @@
+@use 'sass:math';
+
+@mixin fluid-text($min, $max){
+  font-size: clamp(#{$min}px, #{$max / 1440 * 100}vw, #{$max}px);
+}
+
+@mixin abc-center{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+@mixin square($value){
+  min-width: #{$value}px;
+  min-height: #{$value}px;
+  width: 100%;
+  height: 100%;
+}
+
+@mixin hover{
+  @media(hover: hover){
+    &:hover{
+      @content;
+    }
+  }
+
+  @media(hover: none){
+    &:active{
+      @content;
+    }
+  }
+}
+
+@mixin flex-column{
+  display: flex;
+  flex-direction: column;
+}
+
+@mixin flex-center{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@function fluid($min: 16, $max: 48) {
+  $maxViewportWidth: 1440;
+  $minViewportWidth: 320;
+
+  $slope: math.div(($max - $min), ($maxViewportWidth - $minViewportWidth));
+  $yAxisIntersection: -$minViewportWidth * $slope + $min;
+
+  @return clamp(
+    #{$min * 1px},
+    #{$yAxisIntersection * 1px} + #{$slope * 100vw},
+    #{$max * 1px}
+  );
+}

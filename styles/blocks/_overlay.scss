@@ -1,0 +1,27 @@
+.overlay{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  column-gap: clamp(60px, 12.5vw, 180px);
+
+  &.overlay-is-active{
+    right: 0;
+  }
+
+  @include desktop {
+    column-gap: 60px;
+  }
+
+  @include tablet{
+    position: absolute;
+    top: 0;
+    right: -300px;
+    height: 100vh;
+    max-width: 300px;
+    flex-direction: column;
+    z-index: 100;
+
+    background: var(--color-dark);
+    padding: 70px 20px 20px;
+  }
+}

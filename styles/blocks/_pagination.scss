@@ -1,0 +1,38 @@
+.pagination{
+  position: absolute;
+  left: 50%;
+  bottom: 5%;
+  translate: -50% 0;
+
+  display: flex;
+  column-gap: 25px;
+  align-items: center;
+
+  @include mobile{
+    column-gap: 20px;
+  }
+
+  &__circle{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 1px solid var(--color-light);
+
+    @include mobile{
+      width: clamp(12px, 2.6vw, 20px);
+      height: clamp(12px, 2.6vw, 20px);
+    }
+
+    @include hover{
+      cursor: pointer;
+
+      &:not(:is(.is-painted)){
+        border-color: var(--color-orange);
+      }
+    }
+  }
+
+  .is-painted{
+    background-color: var(--color-light);
+  }
+}
